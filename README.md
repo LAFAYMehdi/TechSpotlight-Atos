@@ -2,7 +2,7 @@
 
 ## Atos    
 
-[TechSpotlight présente Atos](https://lafaymehdi.github.io/SAE-S1.05-06/)
+[TechSpotlight présente Atos](https://lafaymehdi.github.io/TechSpotlight-Atos/)
 
 ## Membres du groupe :
 
@@ -37,7 +37,7 @@ Ayman MAAROUFI et Mehdi Lafay
 
 **Auteur : Ayman MAAROUFI**  
 
-Vérification W3C : [Détail ICI](https://validator.w3.org/nu/?showsource=yes&showoutline=yes&showimagereport=yes&doc=https://lafaymehdi.github.io/SAE-S1.05-06/index.html)
+Vérification W3C : [Détail ICI](https://validator.w3.org/nu/?showsource=yes&showoutline=yes&showimagereport=yes&doc=https://lafaymehdi.github.io/TechSpotlight-Atos/index.html)
 
 
 ![capture d'écran de la conformité de la page ...](Doc/capture_1_W3C.png)
@@ -50,7 +50,7 @@ Vérification W3C : [Détail ICI](https://validator.w3.org/nu/?showsource=yes&sh
 
 **Auteur : Mohamed-Younes IMLOUL**  
 
-Vérification W3C : [Détail ICI](https://validator.w3.org/nu/?showsource=yes&showoutline=yes&showimagereport=yes&doc=https://lafaymehdi.github.io/SAE-S1.05-06/Pages/PageService.html)
+Vérification W3C : [Détail ICI](https://validator.w3.org/nu/?showsource=yes&showoutline=yes&showimagereport=yes&doc=https://lafaymehdi.github.io/TechSpotlight-Atos/Pages/PageService.html)
 
 
 ![capture d'écran de la conformité de la page ...](Doc/capture_2_W3C.png)
@@ -62,7 +62,7 @@ Vérification W3C : [Détail ICI](https://validator.w3.org/nu/?showsource=yes&sh
 
 **Auteur : Mehdi LAFAY** 
 
-Vérification W3C : [Détail ICI](https://validator.w3.org/nu/?showsource=yes&showoutline=yes&showimagereport=yes&doc=https://lafaymehdi.github.io/SAE-S1.05-06/Pages/PageEco.html)
+Vérification W3C : [Détail ICI](https://validator.w3.org/nu/?showsource=yes&showoutline=yes&showimagereport=yes&doc=https://lafaymehdi.github.io/TechSpotlight-Atos/Pages/PageEco.html)
 
 
 ![capture d'écran de la conformité de la page ...](Doc/capture_3_W3C.png)
@@ -74,7 +74,7 @@ Vérification W3C : [Détail ICI](https://validator.w3.org/nu/?showsource=yes&sh
 
 **Auteur : Johan HUNDERT** 
 
-Vérification W3C : [Détail ICI](https://validator.w3.org/nu/?showsource=yes&showoutline=yes&showimagereport=yes&doc=https://lafaymehdi.github.io/SAE-S1.05-06/Pages/PageEnv.html)
+Vérification W3C : [Détail ICI](https://validator.w3.org/nu/?showsource=yes&showoutline=yes&showimagereport=yes&doc=https://lafaymehdi.github.io/TechSpotlight-Atos/Pages/PageEnv.html)
 
 
 ![capture d'écran de la conformité de la page ...](Doc/capture_4_W3C.png)
@@ -86,7 +86,7 @@ Vérification W3C : [Détail ICI](https://validator.w3.org/nu/?showsource=yes&sh
 
 **Auteur : Ayman MAAROUFI**  
 
-Vérification W3C : [Détail ICI](https://validator.w3.org/nu/?showsource=yes&showoutline=yes&showimagereport=yes&doc=https://lafaymehdi.github.io/SAE-S1.05-06/Pages/AProp.html)
+Vérification W3C : [Détail ICI](https://validator.w3.org/nu/?showsource=yes&showoutline=yes&showimagereport=yes&doc=https://lafaymehdi.github.io/TechSpotlight-Atos/Pages/AProp.html)
 
 
 ![capture d'écran de la conformité de la page ...](Doc/capture_5_W3C.png)
